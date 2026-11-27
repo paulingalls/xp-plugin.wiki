@@ -1,0 +1,2 @@
+- L1 [sighting] Commit-hook runtime is not checked when a plan adds scratch-repo CLI tests; the overrun is found only after commit (seen: xp-plugin:retro-fixes) -> not proposed
+- L2 [sighting] Cards on one slate that define the same concept can contradict each other; nothing before story review checks meaning across cards (seen: xp-plugin:retro-fixes) -> not proposed

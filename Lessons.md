@@ -8,3 +8,4 @@
 - L11 [sighting] Charter prose tells the seat to refuse what the CLI validates, which can be read as not recording the miss (seen: xp-plugin:lessons-wiki) -> not proposed
 - L12 [sighting] Replacement for #259: Commit-hook runtime is not checked when a plan adds scratch-repo CLI tests; the overrun is found only after commit (seen: xp-plugin:retro-loop) -> not proposed
 - L13 [sighting] Replacement for #260: A test's fake or mutation cannot distinguish the guarded behavior from its absence, so it stays green against a do-nothing guard (seen: xp-plugin:retro-loop) -> not proposed
+- L14 [sighting] A routine manual checklist check is skipped and is noticed only at sprint review (seen: repo@15f4fa:1) -> not proposed

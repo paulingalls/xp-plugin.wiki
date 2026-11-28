@@ -11,3 +11,4 @@
 - L16 [sighting] Card Context asserts what code or prose does without the writer reading it; plan review corrects it (seen: xp-plugin@15f4fa:record-ownership) -> not proposed
 - L17 [sighting] A Measure command refuses or reads falsely depending on the working directory, and the finding handed to the lead goes unrecorded (seen: xp-plugin@15f4fa:record-ownership) -> not proposed
 - L18 [sighting] A lifecycle writer edits or closes every issue a card pointer names without checking the plugin owns that record (seen: xp-plugin@15f4fa:record-ownership) -> not proposed
+- L19 [sighting] A card that rewrites instruction prose specifies the replacement without listing what the deleted text covered, so the rewrite silently narrows coverage (seen: xp-plugin@15f4fa:diff-inventory) -> not proposed

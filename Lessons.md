@@ -1,4 +1,4 @@
-- last: L26
+- last: L33
 - L2 [sighting] Cards on one slate that define the same concept can contradict each other; nothing before story review checks meaning across cards (seen: xp-plugin:retro-fixes, xp-plugin:retro-loop) -> not proposed
 - L4 [sighting] A plan puts an unbounded optional step inside a non-resumable release window (seen: xp-plugin:retro-loop) -> not proposed
 - L7 [sighting] An identity key built by a lossy join lets distinct projects collide silently (seen: xp-plugin:retro-loop, xp-plugin@15f4fa:record-ownership) -> not proposed
@@ -20,3 +20,7 @@
 - L27 [sighting] A card that adds a refusal is not checked against the design authority's list of what may refuse until plan review, after slate review has already expanded it (seen: xp-plugin@15f4fa:review-evidence) -> not proposed
 - L28 [sighting] Retiring a card leaves the sprint title and Measure still claiming the retired card's outcome (seen: xp-plugin@15f4fa:review-evidence) -> not proposed
 - L29 [sighting] A plan assigns the executor a harness walk it cannot launch, which the card had given to the lead (seen: xp-plugin@15f4fa:review-evidence) -> not proposed
+- L30 [proposed] Executors compress unrelated injected PROCESS.md prose to pass the session byte budget, silently dropping instructions (seen: xp-plugin:shared-cards) -> proposal: Add to .xp/system.md Conventions: PROCESS.md is at the session-start budget; a card that adds PROCESS.md prose names the lines it deletes; never compress unrelated lines to fit.; sightings: shared-02 review 1 F2 and shared-03 review 1, both in xp-plugin:shared-cards; cost: Two review findings and two fix rounds. Each loss was silent: the byte-budget test stayed green while shipped agent instructions lost meaning (the sprint open/land republish cue, 'tell the user after'); form: The budget cannot be deleted because Codex's hook limit is external, and the test cannot check meaning. One system.md line reaches the planner and executor before they write; a review round reaches them only after
+- L31 [sighting] A card that changes what reaches a shared or public record did not trace each later writer and reader of that state before sprint review (seen: xp-plugin:shared-cards) -> not proposed
+- L32 [sighting] An absolute size assertion in one card's Acceptance breaks once later cards in the same sprint spend the planned headroom (seen: xp-plugin:shared-cards) -> not proposed
+- L33 [sighting] A no-behavior-change refactor dropped diagnostic text from an error message (seen: xp-plugin:shared-cards) -> not proposed
